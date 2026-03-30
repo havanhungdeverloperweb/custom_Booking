@@ -36,4 +36,4 @@ Trình bày về kiến trúc Server, các API Endpoints, cấu trúc Cơ sở d
 
 ---
 
-*Tài liệu được sinh tự động nhằm mục đích giúp Developer và Maintainer dễ dàng nắm bắt kiến trúc và luồng dữ liệu của hệ thống.*
+*Tài liệu được sinh tự động nhằm mục đích giúp Developer và Maintainer dễ dàng nắm bắt kiến trúc và luồng dữ liệu của hệ thống*
